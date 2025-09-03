@@ -3,7 +3,7 @@ import './App.css';
 function Mycomponent() {
   return (
     <div>
-      component
+      props
     </div>
   );
 }
